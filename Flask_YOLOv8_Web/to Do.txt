@@ -1,0 +1,5 @@
+- Add Exit Option For Video
+- Add Assign and Exit Options For Webcam
+- Add Extract Video Option For Video
+- Add Extract Video Option for Webcam
+- Add Picture Option
