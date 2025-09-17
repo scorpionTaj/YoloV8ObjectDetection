@@ -2,4 +2,3 @@ Flask_YOLOv8_Web/__pycache__/
 */output.avi
 */*.mp4
 /Flask_YOLOv8_Web/static/files/*.mp4
-YOLO-Weights/*
